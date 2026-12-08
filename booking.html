@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#2769d9" name="theme-color"/>
+  <title>
+   Book Now | Jet, Set, Go! Travels
+  </title>
+  <meta content="Discover Cebu and the Philippine islands with Jet, Set, Go Travels. Trips planned around your interests, schedule, and budget." name="description"/>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <script>
+   tailwind.config = { theme: { extend: { colors: { jetblue: '#2769d9', jetnavy: '#062d3b', jetcream: '#fff4d8', jetyellow: '#ffd85a' } } } };
+  </script>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="container nav-wrap">
+    <a aria-label="Jet, Set, Go! Travels home" class="brand" href="index.html">
+     <img alt="Jet, Set, Go Travels logo" src="assets/jet-set-go-logo.webp"/>
+     <span class="brand-name">
+      Jet, Set, Go!
+      <small>
+       TRAVELS
+      </small>
+     </span>
+    </a>
+    <button aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav aria-label="Main navigation" class="nav-links">
+     <a data-nav="index.html" href="index.html">
+      Home
+     </a>
+     <a data-nav="about.html" href="about.html">
+      About us
+     </a>
+     <a data-nav="services.html" href="services.html">
+      Services
+     </a>
+     <a data-nav="packages.html" href="packages.html">
+      Explore Packages
+     </a>
+     <a data-nav="gallery.html" href="gallery.html">
+      Gallery
+     </a>
+     <a data-nav="contact.html" href="contact.html">
+      Contact Us
+     </a>
+     <a class="nav-book" data-nav="booking.html" href="booking.html">
+      Book Now
+     </a>
+    </nav>
+   </div>
+  </header>
+  <section class="page-hero">
+   <img alt="" loading="lazy" src="assets/hero.jpeg"/>
+   <div class="container">
+    <span class="eyebrow" style="color:var(--yellow)">
+     Jet, Set, Go!
+    </span>
+    <h1>
+     Book Your Tour
+    </h1>
+    <p>
+     Tell us where you&rsquo;d like to go, when you want to travel, and what you&rsquo;d like to do.
+    </p>
+   </div>
+  </section>
+  <main>
+   <section class="section">
+    <div class="container content-grid">
+     <div class="text-block">
+      <span class="eyebrow">
+       Booking inquiries
+      </span>
+      <h2 class="section-title">
+       Your next journey starts here.
+      </h2>
+      <p>
+       Choose one of our travel packages or tell us about the trip you want to build. We&rsquo;ll put together an itinerary that fits your budget and pace, whether you&rsquo;re planning a family vacation, a barkada getaway, or a trip for two.
+      </p>
+      <p>
+       We&rsquo;ll help you choose a package or plan a trip from scratch.
+      </p>
+      <div class="payment-row">
+       <span class="payment-chip">
+        Cash
+       </span>
+       <span class="payment-chip">
+        Bank Transfers
+       </span>
+       <span class="payment-chip">
+        Debit / Credit Card
+       </span>
+      </div>
+      <p>
+       <strong>
+        Email:
+       </strong>
+       <a href="mailto:jetsetgotravels@gmail.com">
+        jetsetgotravels@gmail.com
+       </a>
+      </p>
+      <p>
+       <strong>
+        Contact:
+       </strong>
+       012-345-6789
+      </p>
+     </div>
+     <form class="booking-form" data-inquiry-form="">
+      <div class="form-grid">
+       <div class="field">
+        <label for="book-first">
+         First Name*
+        </label>
+        <input id="book-first" name="firstName" placeholder="First Name" required=""/>
+       </div>
+       <div class="field">
+        <label for="book-last">
+         Last Name*
+        </label>
+        <input id="book-last" name="lastName" placeholder="Last Name" required=""/>
+       </div>
+       <div class="field full">
+        <label for="book-email">
+         Email Address*
+        </label>
+        <input id="book-email" name="email" placeholder="Email Address" required="" type="email"/>
+       </div>
+       <div class="field">
+        <label for="book-phone">
+         Phone Number*
+        </label>
+        <input id="book-phone" name="phone" placeholder="+63" required="" type="tel"/>
+       </div>
+       <div class="field">
+        <label for="book-package">
+         Package / Trip*
+        </label>
+        <select id="book-package" name="package" required="">
+         <option value="">
+          Choose a package
+         </option>
+         <option>
+          Cebu Heritage Tour &mdash; ₱1,299/person
+         </option>
+         <option>
+          Bohol Eco-Tour &mdash; ₱6,499/person
+         </option>
+         <option>
+          Palawan Adventure Tour &mdash; ₱9,059/person
+         </option>
+         <option>
+          Albay Countryside Tour &mdash; ₱8,599/person
+         </option>
+         <option>
+          Customized package / Build my own trip
+         </option>
+        </select>
+       </div>
+       <div class="field">
+        <label for="travel-date">
+         Preferred travel date
+        </label>
+        <input id="travel-date" name="travelDate" type="date"/>
+       </div>
+       <div class="field">
+        <label for="travelers">
+         Number of travelers
+        </label>
+        <input id="travelers" min="1" name="travelers" placeholder="Number of travelers" type="number"/>
+       </div>
+       <div class="field full">
+        <label for="booking-message">
+         Tell us about your trip*
+        </label>
+        <textarea id="booking-message" name="message" placeholder="Destination, interests, schedule, budget, or any special requests" required=""></textarea>
+       </div>
+       <div class="field full">
+        <button class="btn" type="submit">
+         Prepare Booking Inquiry &rarr;
+        </button>
+        <p style="font-size:.75rem;color:#66737f;line-height:1.5">
+         A confirmation popup will appear. Your details will be placed into an email draft; send it to complete your inquiry. This website does not process payments or issue booking confirmations automatically.
+        </p>
+       </div>
+      </div>
+     </form>
+    </div>
+   </section>
+  </main>
+  <section class="cta-band">
+   <img alt="" loading="lazy" src="assets/hero.jpeg"/>
+   <div class="container">
+    <h2>
+     Ready to Plan Your Next Trip?
+    </h2>
+    <p>
+     We&rsquo;ll help you choose a package or plan a trip from scratch.
+    </p>
+    <a class="btn" href="booking.html">
+     Book Now &rarr;
+    </a>
+   </div>
+  </section>
+  <footer class="site-footer">
+   <div class="container">
+    <div class="footer-grid">
+     <div>
+      <h3>
+       Jet, Set, Go!
+      </h3>
+      <p>
+       📍 Calyx Center, 5th Floor, IT Park, Cebu City, 6000, Cebu, Philippines
+      </p>
+      <p>
+       &phone; 012-345-6789
+       <br/>
+       ✉ jetsetgotravels@gmail.com
+      </p>
+      <p>
+       www.jetsetgotravels.com
+      </p>
+     </div>
+     <div>
+      <h3>
+       Quick Links
+      </h3>
+      <div class="footer-links">
+       <a href="index.html">
+        Home
+       </a>
+       <a href="packages.html">
+        Explore Packages
+       </a>
+       <a href="contact.html">
+        Contact Us
+       </a>
+       <a href="booking.html">
+        Book Now
+       </a>
+       <a href="contact.html#review">
+        Send us a review
+       </a>
+      </div>
+     </div>
+     <div>
+      <h3>
+       Send us a review
+      </h3>
+      <p>
+       Share your experiences
+      </p>
+      <form class="review-form" data-email-form="">
+       <input aria-label="Share your experiences" name="review" placeholder="Share your experiences" required=""/>
+       <button type="submit">
+        Send
+       </button>
+      </form>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      &copy;
+      <span id="year">
+      </span>
+      Jet, Set, Go Travels
+     </span>
+     <span>
+      Go far, go fast, go Jet Set Go.
+     </span>
+    </div>
+   </div>
+  </footer>
+  <div aria-labelledby="modal-title" aria-modal="true" class="modal-backdrop" id="confirmation-modal" role="dialog">
+   <div class="modal">
+    <button aria-label="Close confirmation" class="modal-close" type="button">
+     &times;
+    </button>
+    <span class="pill">
+     Inquiry prepared
+    </span>
+    <h2 id="modal-title">
+     Thanks for reaching out!
+    </h2>
+    <p id="modal-message">
+     Your inquiry has been prepared. Please send the email draft to complete your request.
+    </p>
+    <div class="modal-actions">
+     <a class="btn" href="mailto:jetsetgotravels@gmail.com" id="send-email-link">
+      Open email draft
+     </a>
+     <button class="btn btn-outline modal-close-action" type="button">
+      Close
+     </button>
+    </div>
+   </div>
+  </div>
+  <script defer="" src="script.js">
+  </script>
+ </body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#2769d9" name="theme-color"/>
+  <title>
+   Home | Jet, Set, Go! Travels
+  </title>
+  <meta content="Discover Cebu and the Philippine islands with Jet, Set, Go Travels. Trips planned around your interests, schedule, and budget." name="description"/>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <script>
+   tailwind.config = { theme: { extend: { colors: { jetblue: '#2769d9', jetnavy: '#062d3b', jetcream: '#fff4d8', jetyellow: '#ffd85a' } } } };
+  </script>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="container nav-wrap">
+    <a aria-label="Jet, Set, Go! Travels home" class="brand" href="index.html">
+     <img alt="Jet, Set, Go Travels logo" src="assets/jet-set-go-logo.webp"/>
+     <span class="brand-name">
+      Jet, Set, Go!
+      <small>
+       TRAVELS
+      </small>
+     </span>
+    </a>
+    <button aria-expanded="false" aria-label="Open navigation menu" class="menu-toggle">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav aria-label="Main navigation" class="nav-links">
+     <a data-nav="index.html" href="index.html">
+      Home
+     </a>
+     <a data-nav="about.html" href="about.html">
+      About us
+     </a>
+     <a data-nav="services.html" href="services.html">
+      Services
+     </a>
+     <a data-nav="packages.html" href="packages.html">
+      Explore Packages
+     </a>
+     <a data-nav="gallery.html" href="gallery.html">
+      Gallery
+     </a>
+     <a data-nav="contact.html" href="contact.html">
+      Contact Us
+     </a>
+     <a class="nav-book" data-nav="booking.html" href="booking.html">
+      Book Now
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="hero">
+    <img alt="Limestone islands and turquoise waters in the Philippines" class="hero-bg" src="assets/hero.jpeg"/>
+    <div class="container hero-content hero-content-branding" data-reveal="">
+     <span class="eyebrow" style="color:var(--yellow)">
+      Book your tour now!
+     </span>
+     <h1>
+      GO FAR, GO FAST,
+      <br/>
+      <span>
+       GO JET SET GO
+      </span>
+     </h1>
+     <p>
+      Discover Cebu and the Philippine islands with trips planned around your interests, schedule, and budget.
+     </p>
+     <div class="hero-actions">
+      <a class="btn" href="packages.html">
+       Explore Packages &rarr;
+      </a>
+      <a class="btn btn-light" href="booking.html">
+       Book Your Tour Now!
+      </a>
+     </div>
+    </div>
+    <div aria-label="Jet, Set, Go! Travels brand logo" class="hero-logo-emblem" data-reveal="">
+     <img alt="Jet, Set, Go! Travels illustrated airplane and globe logo" fetchpriority="high" loading="eager" src="assets/jet-set-go-logo.webp"/>
+    </div>
+   </section>
+   <section class="section cebu-video-section" id="cebu-video">
+    <div class="container">
+     <div class="video-section-heading" data-reveal="">
+      <div>
+       <span class="eyebrow">
+        CEBU IN MOTION
+       </span>
+       <h2 class="section-title">
+        See Cebu for yourself.
+       </h2>
+      </div>
+      <p class="lead">
+       A little inspiration for your next island escape. Watch the Cebu tourism video here, then tell us what you&rsquo;d like to experience.
+      </p>
+     </div>
+     <div class="video-frame" data-reveal="">
+      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/YRiiJ92UKus?rel=0&amp;modestbranding=1&amp;playsinline=1" title="Cebu tourism promotional video">
+      </iframe>
+     </div>
+     <div class="video-caption">
+      <p>
+       Cebu tourism promotional video
+      </p>
+      <a class="video-watch-link" href="https://youtu.be/YRiiJ92UKus?si=331jkDboSP1VSjzA" rel="noopener noreferrer" target="_blank">
+       Watch on YouTube &nearrow;
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+       <span class="eyebrow">
+        Find your next adventure
+       </span>
+       <h2 class="section-title">
+        See Philippine&rsquo;s Top Destinations!
+       </h2>
+       <p class="lead">
+        Explore the latest packages and find your next unforgettable adventure with us.
+       </p>
+      </div>
+      <a class="btn btn-outline" href="gallery.html">
+       View gallery &rarr;
+      </a>
+     </div>
+     <div class="destination-row">
+      <a class="destination-card" href="packages.html">
+       <img alt="Cebu marine life" src="assets/cebu.jpeg"/>
+       <span>
+        Cebu
+       </span>
+      </a>
+      <a class="destination-card" href="packages.html">
+       <img alt="Cultural encounter in the Philippines" src="assets/baguio.png"/>
+       <span>
+        Baguio
+       </span>
+      </a>
+      <a class="destination-card" href="packages.html">
+       <img alt="Sailing boats at sunset" src="assets/boracay.jpeg"/>
+       <span>
+        Boracay
+       </span>
+      </a>
+      <a class="destination-card" href="packages.html">
+       <img alt="Green islands and blue water" src="assets/siargao.jpeg"/>
+       <span>
+        Siargao
+       </span>
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section welcome">
+    <div class="container welcome-grid">
+     <div class="photo-collage" data-reveal="">
+      <img alt="Aerial view of a beach" src="assets/beach.jpeg"/>
+      <img alt="Traveler enjoying a clear-water boat activity" src="assets/water-activity.webp"/>
+      <img alt="Tropical island scenery" src="assets/island.jpeg"/>
+      <div aria-label="Photo descriptions" class="photo-labels">
+       <span class="photo-label">
+        Island escapes
+       </span>
+       <span class="photo-label">
+        On the water
+       </span>
+       <span class="photo-label">
+        Tropical scenery
+       </span>
+      </div>
+     </div>
+     <div data-reveal="">
+      <span class="eyebrow" style="color:var(--yellow)">
+       Welcome to Jet Set Go Travels!
+      </span>
+      <h2>
+       Welcome to Jet
+       <br/>
+       Set Go Travels!
+      </h2>
+      <p>
+       We&rsquo;re a Cebu City&ndash;based travel agency that helps solo travelers, couples, families, and small groups explore the Philippines. From island getaways to food and heritage tours, we plan trips around what you want to experience. We can also help arrange flights, accommodations, and tours so you can spend more time enjoying the journey.
+      </p>
+      <div class="stats">
+       <div class="stat">
+        <strong>
+         100+
+        </strong>
+        <span>
+         Happy customers
+        </span>
+       </div>
+       <div class="stat">
+        <strong>
+         150+
+        </strong>
+        <span>
+         Customized packages
+        </span>
+       </div>
+       <div class="stat">
+        <strong>
+         10K+
+        </strong>
+        <span>
+         &nbsp;
+        </span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+       <span class="eyebrow">
+        Travel favorites
+       </span>
+       <h2 class="section-title">
+        Our Popular Travel Packages
+       </h2>
+       <p class="lead">
+        Explore our latest travel packages and find your next adventure with Jet Set Go Travels. Choose a package that catches your eye, or let us tailor a trip to your travel dates, interests, and budget.
+       </p>
+      </div>
+      <a class="btn btn-outline" href="packages.html">
+       See All Packages &rarr;
+      </a>
+     </div>
+     <div class="package-grid">
+      <article class="package-card" data-reveal="">
+       <div class="package-image">
+        <img alt="Cebu Heritage Tour" loading="lazy" src="assets/heritage.jpeg"/>
+        <span class="promo">
+         PROMO
+        </span>
+       </div>
+       <div class="package-body">
+        <h3>
+         Cebu Heritage Tour
+        </h3>
+        <div class="price">
+         ₱1,299
+         <small>
+          / person
+         </small>
+        </div>
+        <a class="btn btn-outline" href="booking.html?package=cebu-heritage" style="margin-top:12px;padding:9px 14px;font-size:.75rem">
+         Book Now +
+        </a>
+       </div>
+      </article>
+      <article class="package-card" data-reveal="">
+       <div class="package-image">
+        <img alt="Bohol Eco-Tour" loading="lazy" src="assets/bohol.jpeg"/>
+        <span class="promo">
+         PROMO
+        </span>
+       </div>
+       <div class="package-body">
+        <h3>
+         Bohol Eco-Tour
+        </h3>
+        <div class="price">
+         ₱6,499
+         <small>
+          / person
+         </small>
+        </div>
+        <a class="btn btn-outline" href="booking.html?package=bohol-eco" style="margin-top:12px;padding:9px 14px;font-size:.75rem">
+         Book Now +
+        </a>
+       </div>
+      </article>
+      <article class="package-card" data-reveal="">
+       <div class="package-image">
+        <img alt="Palawan Adventure Tour" loading="lazy" src="assets/palawan.jpeg"/>
+        <span class="promo">
+         PROMO
+        </span>
+       </div>
+       <div class="package-body">
+        <h3>
+         Palawan Adventure Tour
+        </h3>
+        <div class="price">
+         ₱9,059
+         <small>
+          / person
+         </small>
+        </div>
+        <a class="btn btn-outline" href="booking.html?package=palawan-adventure" style="margin-top:12px;padding:9px 14px;font-size:.75rem">
+         Book Now +
+        </a>
+       </div>
+      </article>
+      <article class="package-card" data-reveal="">
+       <div class="package-image">
+        <img alt="Albay Countryside Tour" loading="lazy" src="assets/albay.jpeg"/>
+        <span class="promo">
+         PROMO
+        </span>
+       </div>
+       <div class="package-body">
+        <h3>
+         Albay Countryside Tour
+        </h3>
+        <div class="price">
+         ₱8,599
+         <small>
+          / person
+         </small>
+        </div>
+        <a class="btn btn-outline" href="booking.html?package=albay-countryside" style="margin-top:12px;padding:9px 14px;font-size:.75rem">
+         Book Now +
+        </a>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section" style="padding-top:0">
+    <div class="container build-trip" data-reveal="">
+     <img alt="Historic stone fort and gateway" src="assets/fort.png"/>
+     <div class="build-trip-content">
+      <span class="eyebrow">
+       Your trip, your way
+      </span>
+      <h2>
+       Build Your
+       <br/>
+       Own Trip!
+      </h2>
+      <p>
+       Tell us where you&rsquo;d like to go, when you want to travel, and what you&rsquo;d like to do. We&rsquo;ll put together an itinerary that fits your budget and pace, whether you&rsquo;re planning a family vacation, a barkada getaway, or a trip for two.
+      </p>
+      <a class="btn" href="booking.html">
+       Inquire Today &rarr;
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+       <span class="eyebrow">
+        Stories from our travelers
+       </span>
+       <h2 class="section-title">
+        Client Testimonials
+       </h2>
+      </div>
+      <a class="btn btn-outline" href="contact.html#review">
+       See All Reviews
+      </a>
+     </div>
+     <div class="review-grid">
+      <article class="review-card" data-reveal="">
+       <div class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </div>
+       <p>
+        We loved having a day for Cebu&rsquo;s historic sites and local food before heading to the beach. The schedule felt relaxed, even with our kids along.
+       </p>
+       <div class="reviewer">
+        TAYLOURGH SLOW
+       </div>
+      </article>
+      <article class="review-card" data-reveal="">
+       <div class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </div>
+       <p>
+        Our barkada wanted plenty of time on the water, and the El Nido itinerary delivered. Kayaking through the lagoon was the highlight of our trip.
+       </p>
+       <div class="reviewer">
+        ARIANA GRANADA
+       </div>
+      </article>
+      <article class="review-card" data-reveal="">
+       <div class="stars">
+        &starf;&starf;&starf;&starf;&starf;
+       </div>
+       <p>
+        The Chocolate Hills were our favorite stop! We also had enough free time to enjoy Panglao and grab dinner on our own.
+       </p>
+       <div class="reviewer">
+        DANIEL PADAPLIN
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+  </main>
+  <section class="cta-band">
+   <img alt="" loading="lazy" src="assets/hero.jpeg"/>
+   <div class="container">
+    <h2>
+     Ready to Plan Your Next Trip?
+    </h2>
+    <p>
+     We&rsquo;ll help you choose a package or plan a trip from scratch.
+    </p>
+    <a class="btn" href="booking.html">
+     Book Now &rarr;
+    </a>
+   </div>
+  </section>
+  <footer class="site-footer">
+   <div class="container">
+    <div class="footer-grid">
+     <div>
+      <h3>
+       Jet, Set, Go!
+      </h3>
+      <p>
+       📍 Calyx Center, 5th Floor, IT Park, Cebu City, 6000, Cebu, Philippines
+      </p>
+      <p>
+       &phone; 012-345-6789
+       <br/>
+       ✉ jetsetgotravels@gmail.com
+      </p>
+      <p>
+       www.jetsetgotravels.com
+      </p>
+     </div>
+     <div>
+      <h3>
+       Quick Links
+      </h3>
+      <div class="footer-links">
+       <a href="index.html">
+        Home
+       </a>
+       <a href="packages.html">
+        Explore Packages
+       </a>
+       <a href="contact.html">
+        Contact Us
+       </a>
+       <a href="booking.html">
+        Book Now
+       </a>
+       <a href="contact.html#review">
+        Send us a review
+       </a>
+      </div>
+     </div>
+     <div>
+      <h3>
+       Send us a review
+      </h3>
+      <p>
+       Share your experiences
+      </p>
+      <form class="review-form" data-email-form="">
+       <input aria-label="Share your experiences" name="review" placeholder="Share your experiences" required=""/>
+       <button type="submit">
+        Send
+       </button>
+      </form>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <span>
+      &copy;
+      <span id="year">
+      </span>
+      Jet, Set, Go Travels
+     </span>
+     <span>
+      Go far, go fast, go Jet Set Go.
+     </span>
+    </div>
+   </div>
+  </footer>
+  <div aria-labelledby="modal-title" aria-modal="true" class="modal-backdrop" id="confirmation-modal" role="dialog">
+   <div class="modal">
+    <button aria-label="Close confirmation" class="modal-close" type="button">
+     &times;
+    </button>
+    <span class="pill">
+     Inquiry prepared
+    </span>
+    <h2 id="modal-title">
+     Thanks for reaching out!
+    </h2>
+    <p id="modal-message">
+     Your inquiry has been prepared. Please send the email draft to complete your request.
+    </p>
+    <div class="modal-actions">
+     <a class="btn" href="mailto:jetsetgotravels@gmail.com" id="send-email-link">
+      Open email draft
+     </a>
+     <button class="btn btn-outline modal-close-action" type="button">
+      Close
+     </button>
+    </div>
+   </div>
+  </div>
+  <script defer="" src="script.js">
+  </script>
+ </body>
+</html>
